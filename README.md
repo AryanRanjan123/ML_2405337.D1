@@ -61,13 +61,9 @@ The graph below shows how attendance percentages are distributed among Lok Sabha
 4. Open the notebook in Jupyter.
 5. Run the cells one by one.
 
-## What I Learned
 
-While working on this project, I got some practical experience with Pandas, handling Excel data, calculating percentages, and creating graphs using Python.
 
-This was also a good opportunity for me to practise data analysis on an actual dataset.
 
----
 
-**Aryan Ranjan**  
-B.Tech CSE | KIIT University
+
+
